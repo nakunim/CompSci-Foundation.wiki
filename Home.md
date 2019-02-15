@@ -38,7 +38,7 @@ c.	The main store
 d.	All of above
 8.	What is the permanent memory build into your computer called?
 a.	RAM
-b.	ROM
+**b.	ROM**
 c.	CPU
 d.	CD_ROM
 9.	Which of the following will you required to hear music on your computer?
@@ -57,7 +57,7 @@ b.	Magnetic field
 c.	Ultraviolet rays
 d.	None of the above
 12.	Which of these RAMs access data faster?
-a.	SRAM
+**a.	SRAM**
 b.	DRAM
 c.	DRDRAM
 d.	RAM

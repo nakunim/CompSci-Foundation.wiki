@@ -63,7 +63,7 @@ c.	DRDRAM
 d.	RAM
 13.	Which is the memory directly connected to the CPU?
 a.	Primary memory
-b.	Secondary memory
+**b.	Secondary memory**
 c.	RAM
 d.	ROM
 14.	The various cards in a PC require ______ voltage to function

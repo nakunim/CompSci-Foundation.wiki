@@ -35,7 +35,7 @@ d.	Motherboard
 a.	Control unit
 b.	Arithmetic and logic unit
 c.	The main store
-d.	All of above
+d.	**All of above**
 8.	What is the permanent memory build into your computer called?
 a.	RAM
 **b.	ROM**

@@ -68,7 +68,7 @@ c.	RAM
 d.	ROM
 14.	The various cards in a PC require ______ voltage to function
 a.	AC
-b.	DC
+**b.	DC**
 c.	Both A and B
 d.	None of the above
 15.	Which has more storage capacity?

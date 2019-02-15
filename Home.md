@@ -77,7 +77,7 @@ b.	CD
 **c.	DVD**
 d.	Motherboard
 16.	What type of memory is a PEN drive?
-a.	Flash memory
+**a.	Flash memory**
 b.	Cache memory
 c.	Both A & B
 d.	None of the above

@@ -19,7 +19,7 @@ d.	All the above
 4.	A CD-ROM is ________.
 a.	An optical ROM
 b.	An erasable ROM
-c.	A magnetic ROM
+c.	**A magnetic ROM**
 d.	None of the above
 5.	Which bus is bidirectional?
 a.	Data bus

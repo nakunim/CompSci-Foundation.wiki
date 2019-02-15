@@ -74,7 +74,7 @@ d.	None of the above
 15.	Which has more storage capacity?
 a.	Floppy disk
 b.	CD
-c.	DVD
+**c.	DVD**
 d.	Motherboard
 16.	What type of memory is a PEN drive?
 a.	Flash memory

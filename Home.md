@@ -5,7 +5,7 @@ Wiki – Group Work
 a.	Hard disk
 b.	D-ROM
 c.	Floppy disk
-d.	Motherboard
+**d.	Motherboard**
 2.	What is external memory called?
 a.	Primary memory
 b.	Secondary memory

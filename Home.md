@@ -42,13 +42,13 @@ b.	ROM
 c.	CPU
 d.	CD_ROM
 9.	Which of the following will you required to hear music on your computer?
-a.	Sound Card
+**a.	Sound Card**
 b.	Video Card
 c.	Mouse
 d.	Joy Stick
 10.	How many bits are used in the data bus?
 a.	7
-b.	8
+**b.	8**
 c.	9
 d.	2
 11.	EEPROM can be erased using:

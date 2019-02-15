@@ -54,7 +54,7 @@ d.	2
 11.	EEPROM can be erased using:
 a.	Electrical charge
 b.	Magnetic field
-c.	Ultraviolet rays
+**c.	Ultraviolet rays**
 d.	None of the above
 12.	Which of these RAMs access data faster?
 **a.	SRAM**
